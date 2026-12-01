@@ -1,0 +1,8 @@
+#!/bin/sh
+
+if pgrep -x "rofi" > /dev/null; then
+  pkill -x rofi
+  exit 0
+fi
+
+runapp -- rofi -show drun -show-icons -run-command "runapp -- {cmd}"

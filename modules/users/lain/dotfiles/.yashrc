@@ -1,0 +1,16 @@
+. --autoload --no-alias initialization/common
+
+y() {
+  set -- "$@" --cwd-file "$(mktemp -t yazi-cwd.XXXXXX)"
+  command yazi "$@"
+  shift $(($# - 1))
+  set -- "$(
+    command cat <"$1"
+    printf .
+    command rm -f -- "$1"
+  )"
+  set -- "${1%.}"
+  [ "$1" != "$PWD" ] && [ -d "$1" ] && command cd -- "$1" || command true
+}
+
+eval "$(oh-my-posh init yash)"

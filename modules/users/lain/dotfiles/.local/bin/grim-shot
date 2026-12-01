@@ -1,0 +1,8 @@
+#!/bin/sh
+
+file_format="png"
+target="$HOME/Pictures/Screenshots/screenshot-$(date +'%Y-%m-%d-%H%M%S').png"
+
+grim -t "$file_format" -g "$(slurp)" "$target"
+
+wl-copy --type "image/$file_format" <"$target"

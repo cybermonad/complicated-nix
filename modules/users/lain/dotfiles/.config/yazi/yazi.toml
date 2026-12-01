@@ -1,0 +1,24 @@
+[opener]
+mpv = [
+  { run = "mpv %s", orphan = true, for = "unix", desc = "Open with mpv" },
+]
+imv = [
+  { run = "imv %s", orphan = true, for = "unix", desc = "Open with imv" },
+]
+zathura = [
+  { run = "zathura %s", orphan = true, for = "unix", desc = "Open with Zathura" },
+]
+nvim = [
+  { run = "nvim %s", block = true, for = "unix", desc = "Edit with Neovim" },
+]
+
+[open]
+prepend_rules = [
+  { mime = "video/*", use = "mpv" },
+  { mime = "audio/*", use = "mpv" },
+  { mime = "image/*", use = "imv" },
+  { url = "*.{jpg,jpeg,png,heic}", use = "imv" },
+  { url = "*.pdf", use = "zathura" },
+  { mime = "text/*", use = "nvim" },
+  { url = "*.{js,json,jsonc,ts,jsx,tsx,yaml,toml,xml,sh,fish}", use = "nvim" },
+]

@@ -1,0 +1,21 @@
+theme = dark:iTerm2 Solarized Dark,light:iTerm2 Solarized Light
+
+# shell-integration = zsh
+command = yash
+
+font-family = "UbuntuMono Nerd Font"
+font-size = 14
+
+resize-overlay = never
+
+window-padding-balance = true
+window-padding-color = extend
+
+window-vsync = false
+
+cursor-style-blink = false
+confirm-close-surface = false
+
+keybind = ctrl+r=reload_config
+keybind = ctrl+q=quit
+keybind = f11=toggle_fullscreen

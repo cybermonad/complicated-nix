@@ -1,0 +1,12 @@
+{
+  "diagnostics": {
+    "globals": ["vim"]
+  },
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "Lua.format.enable": true,
+  "Lua.format.defaultConfig": {
+    "indent_style": "space",
+    "indent_size": "3",
+    "continuation_indent_size": "3"
+  }
+}
