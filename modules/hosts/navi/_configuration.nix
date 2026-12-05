@@ -15,12 +15,19 @@
     steam-run
     ayugram-desktop
     zathura
+    osu-lazer-bin
+    unstable.lutris
     tmux
     ghostty
+    nwg-look
+    yaru-theme
+    gnome-tweaks
+    piper
     helium
     keepassxc
     stow
     yash
+    qbittorrent
     runapp
     alejandra # nix language formatter
     mpv
@@ -33,9 +40,17 @@
     obsidian
     unstable.oh-my-posh # stable version has no yash support
     trash-cli
+    rpatool
   ];
 
+  services.ratbagd.enable = true;
+
   programs.obs-studio.enable = true;
+
+  hardware.opentabletdriver = {
+    enable = true;
+    daemon.enable = true;
+  };
 
   time.timeZone = "Asia/Bishkek";
 
